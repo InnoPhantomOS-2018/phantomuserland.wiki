@@ -3,7 +3,9 @@
 Userspace serial port is implemented in `/phantomuserland/phantom/dev/driver_isa_com.c` (untested)
 with struct `com_port_t`.
 
-It initializes with `phantom_device_t * driver_isa_com_probe( int port, int irq, int stage )`
+It initializes with
+
+ `phantom_device_t * driver_isa_com_probe( int port, int irq, int stage )`
 
 It starts with `static int com_start(phantom_device_t *dev)`,
  
