@@ -1,4 +1,4 @@
-In Phantom OS serial port is used for external logging. 
+### User space serial port
 
 Userspace serial port is implemented in `/phantomuserland/phantom/dev/driver_isa_com.c` (untested)
 with struct `com_port_t`.
@@ -37,7 +37,9 @@ There is a function allowing to change baud rate:
 
 Userspace port can be detected with **static int com_detect(int unit, int addr)**.
 
+### Kernel space serial port
 
+In Phantom OS serial port is used for external logging. 
 
 Serial port for debugging mode is implemented in _oldtree/kernel/phantom/ia32/debug_console.c_ and is used by kernel
 
