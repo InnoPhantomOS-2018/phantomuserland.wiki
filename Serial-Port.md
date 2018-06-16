@@ -1,7 +1,7 @@
 In Phantom OS serial port is used for external logging. 
 
-Userspace serial port is implemented in _/phantomuserland/phantom/dev/driver_isa_com.c_ (untested)
-with struct **com_port_t**.
+Userspace serial port is implemented in `/phantomuserland/phantom/dev/driver_isa_com.c` (untested)
+with struct `com_port_t`.
 
 It initializes with **phantom_device_t * driver_isa_com_probe( int port, int irq, int stage )**(?)
 
