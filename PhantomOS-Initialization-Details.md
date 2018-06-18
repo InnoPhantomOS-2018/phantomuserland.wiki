@@ -16,7 +16,7 @@ The protected mode is set up by grub itself.
 ### phantom_multiboot_main
 (phantomuserland/oldtree/kernel/phantom/multiboot.c):
 (IA32 only) Gets the multiboot parameters and passes the parameters to the kernel symbol table (phantomuserland/phantom/libphantom/symtab.c).
-1. Tries to check the cookie and goes into an infinite loop if the cookie doesn’t belong to Multiboot2
+1. Tries to check the cookie and goes into an infinite loop if the cookie doesn’t belong to Multiboot
 2. **arch_init_early()** - sets up the basic architecture-dependent things, such as hardware ports and buses. No interrupts or anything else yet
 3. **board_init_early()** - hardware-dependent early initialization (ex. Raspberry PI board requires it’s trap table to exist at address 0)
 4. **board_init_cpu_management()** - initializes everything needed for cpu management on a particular hardware
