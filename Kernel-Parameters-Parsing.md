@@ -14,8 +14,11 @@ Kernel startup args are:
 * `--nocom` - regulates usage of debug console
 * `--unattended` - allows to skip panic situations
 
-Multiboot command line comes like:
+Multiboot command line (input of `void phantom_parse_cmd_line( const char* cmdline )`) looks like:
+
 `kernel_name [<booting-options and foo=bar> --] <args to main>`
+
+(if `kernel_name` is empty then default name 'phantom' is used)
 
 
 After parsing 
