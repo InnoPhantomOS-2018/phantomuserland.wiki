@@ -26,4 +26,8 @@ After parsing
 * `main_argv` will contain `args to main`
 * `main_env` will contain `foo=bar`
 
+All these arguments go to `main()`, but `main_argv` is never used.
+
+
 Default arguments are static const char `*default_argv[] = {"phantom", 0}` and `static const char *default_env[] = {0}`.
+Arguments often are rewritten in code.
