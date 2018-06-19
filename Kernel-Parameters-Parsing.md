@@ -22,8 +22,8 @@ Multiboot command line (input of `void phantom_parse_cmd_line( const char* cmdli
 
 
 After parsing 
-* boot_argv will contain booting-options
-* main_argv will contain args to main
-* main_env will contain foo=bar
+* `boot_argv` will contain `booting-options`
+* `main_argv` will contain `args to main`
+* `main_env` will contain `foo=bar`
 
 Default arguments are static const char `*default_argv[] = {"phantom", 0}` and `static const char *default_env[] = {0}`.
